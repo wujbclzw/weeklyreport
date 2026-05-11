@@ -3,6 +3,8 @@ import { auth } from "@/lib/auth";
 import { getAllCommitsInRange, getWeekRange } from "@/lib/github";
 import { summarizeCommits, generateMarkdownReport } from "@/lib/volcengine";
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(request: NextRequest) {
   try {
     const session = await auth();
